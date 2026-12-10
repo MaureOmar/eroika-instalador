@@ -1,0 +1,7 @@
+[Unit]
+Description=EROika · reconexión de la impresora térmica USB
+After=systemd-udevd.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/eroika-printer-recover

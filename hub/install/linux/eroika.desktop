@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=EROika
+GenericName=Punto de venta EROika
+Comment=Abre EROika y el hub local con la impresora térmica
+Exec=/usr/local/bin/eroika
+Icon=eroika
+Terminal=false
+Categories=Office;Finance;
+StartupNotify=true
