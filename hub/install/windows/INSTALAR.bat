@@ -55,7 +55,7 @@ echo.
 echo  SOLUCION:
 echo    1. Hace clic derecho sobre el archivo .zip
 echo    2. Elegi "Extraer aqui" (o "Extraer en EROika-Para-Windows\")
-echo    3. Abrí la carpeta que quedó y ejecutá desde ahí el INSTALAR.bat
+echo    3. Abri la carpeta que quedo y ejecuta desde ahi el INSTALAR.bat
 echo.
 echo  IMPORTANTE: este instalador NO instala drivers de la impresora: Windows
 echo  ya la reconoce solo al enchufarla. Si la impresora ya imprime desde

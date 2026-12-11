@@ -1,4 +1,4 @@
-# EROika · Impresión raw ESC/POS en Windows via winspool.drv (WritePrinter)
+# EROika - Impresion raw ESC/POS en Windows via winspool.drv (WritePrinter)
 # Uso: powershell -ExecutionPolicy Bypass -File imprimir.ps1 -Printer "POS-80C" -DataFile "C:\temp\ticket.bin"
 # El archivo DataFile contiene los bytes ESC/POS crudos generados por el hub.
 
